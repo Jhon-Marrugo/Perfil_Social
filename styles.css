@@ -1,54 +1,92 @@
-body{
-    font-family: Inter, Arial, Helvetica, sans-serif;
-    font-size: 14px;
-    color: hsl(0, 0%, 100%);
-    background-color: hsl(0, 0%, 8%);
+@font-face {
+    font-family: Inter;
+    src: url("assets/fonts/Inter-VariableFont_slnt,wght.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+body {
+    box-sizing: border-box;
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px;
+    background-color: hsl(0, 0%, 8%);
+    color: hsl(0, 0%, 100%);
+    font-family: Inter, Arial, Helvetica, sans-serif;
+    font-size: 14px;
 }
-.tarjeta{
-    text-align: center;
+
+.tarjeta {
+    box-sizing: border-box;
+    width: 384px;
+    max-width: 100%;
+    padding: 40px;
+    border-radius: 12px;
     background-color: hsl(0, 0%, 12%);
-    border-radius: 20px;
-    padding: 30px;
-    min-width: 300px;
-    min-height: 450px;
-}
-img{
-    width: 85px;
-    height: 90px;
-    border-radius: 50px;
-}
-.tarjeta div{
     text-align: center;
+}
+
+.tarjeta img {
+    display: block;
+    width: 88px;
+    height: 88px;
+    margin: 0 auto;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.tarjeta h1 {
+    margin: 24px 0 8px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.ciudad {
+    margin: 0;
+    color: hsl(75, 94%, 57%);
+    font-weight: 700;
+}
+
+.parrafo {
+    margin: 28px 0 24px;
+}
+
+.tarjeta div {
+    margin-bottom: 16px;
+    border-radius: 8px;
     background-color: hsl(0, 0%, 20%);
-    border-radius: 10px;
-    margin: 15px;
     font-weight: 600;
 }
-.tarjeta a{
-    display: flex;
-    justify-content: center;
-    padding: 15px;
+
+.tarjeta div:last-child {
+    margin-bottom: 0;
 }
-.tarjeta div:hover{
-    background-color: hsl(75, 94%, 57%);
-}
-a:hover{
-    color: hsl(0, 0%, 20%);
-}
-h2{
-    font-weight: 700;
-    margin-bottom: 5px;
-}
-a{
+
+.tarjeta a {
+    display: block;
+    padding: 14px;
+    border-radius: inherit;
     color: hsl(0, 0%, 100%);
     text-decoration: none;
 }
-.ciudad{
-    margin: 0;
-    color: hsl(75, 94%, 57%);
-    font-weight: 500;
+
+.tarjeta a:hover,
+.tarjeta a:focus-visible {
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 8%);
+}
+
+.tarjeta a:focus-visible {
+    outline: 2px solid hsl(0, 0%, 100%);
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .tarjeta {
+        padding: 24px;
+    }
 }
